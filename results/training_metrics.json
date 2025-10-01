@@ -1,0 +1,14 @@
+{
+  "best_val_acc": 89.44591029023746,
+  "test_acc": 89.47368421052632,
+  "training_time_minutes": 40.46348072290421,
+  "epochs": 15,
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ]
+}

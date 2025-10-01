@@ -84,7 +84,7 @@ class ConveyorSimulator:
         print(f"   Estimated duration: {len(image_paths) * interval:.1f} seconds")
 
         # Create results directory
-        results_dir = Path('/results/')
+        results_dir = Path('D:/Projects/scrap-classification/results')
         results_dir.mkdir(exist_ok=True)
 
         # Create CSV file for logging
@@ -336,6 +336,7 @@ def main():
     review_path = manual_override_demo(csv_path)
 
     print("\n" + "=" * 60)
+    print("✅ ALL SIMULATIONS COMPLETE!")
     print("=" * 60)
     print(f"\n📦 Generated Files:")
     print(f"   1. Simulation results: {csv_path}")
